@@ -102,10 +102,11 @@ Stage the clone in this order:
 
 Do not wait until the end to validate. After each stage, check the relevant items in `references/testing-playbook.md`.
 
-### 6. Write back natively
+### 6. Write back natively first, then escalate to code if needed
 
-- Create the output with `feishu_doc` create/write operations.
+- Try `feishu_doc` create/write operations first.
 - Refine with append, insert, update, table, and media operations as needed.
+- If built-in tools can read but cannot reliably create or write, switch to the official user-token script path in `references/user-token-flow.md`.
 - Rebuild navigation honestly: native heading navigation first, clickable links only when stable targets are available.
 - Never fabricate anchors or pretend internal jumps work when they are not guaranteed.
 
