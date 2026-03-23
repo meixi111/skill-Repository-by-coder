@@ -75,6 +75,22 @@ Pass when:
 
 - the new doc is editable, structurally coherent, and honest about any remaining fidelity gaps
 
+## Stage 7: Zip restore flow
+
+Check:
+
+- export zip extracts successfully
+- primary markdown is detected
+- encoding fallback produces readable UTF-8 output
+- referenced images are copied to ASCII-safe names
+- new Feishu doc is created
+- markdown body writes successfully
+- final reply returns the created doc link
+
+Pass when:
+
+- a user can send one zip file and receive one created Feishu doc link without extra manual reconstruction steps
+
 ## Recommended validation rhythm
 
 After each development step:
@@ -82,3 +98,4 @@ After each development step:
 1. run a focused self-check against the stage above
 2. verify referenced tool names still match current OpenClaw tools
 3. fix documentation drift before adding the next module
+4. for zip restore changes, test with a real exported bundle before closing the task

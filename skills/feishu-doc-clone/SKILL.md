@@ -32,12 +32,14 @@ Target fidelity:
 
 Collect only the minimum missing inputs:
 
-- source link: `docx` or `wiki`
+- one source form:
+  - source link: `docx` or `wiki`, or
+  - export bundle: local `zip` containing Markdown and image assets
 - output mode: `new-feishu-doc` by default, `markdown` if requested
 - fidelity target: `content-first` or `layout-preserving`
 - whether images, tables, formulas, and navigation must be preserved
 
-If the user does not specify otherwise, create a new Feishu doc titled `<原标题> - 可编辑副本`.
+If the user does not specify otherwise, create a new Feishu doc titled `<原标题> - 可编辑副本` and always return that created document link.
 
 ## References
 
@@ -141,6 +143,10 @@ Use the current OpenClaw tool names:
 
 - resolve wiki nodes: `feishu_wiki`
 - read or write docs: `feishu_doc`
+- create or rebuild tables: `feishu_doc`
+- upload images or files: `feishu_doc`
+- browser inspection and screenshots: `browser`
+hu_doc`
 - create or rebuild tables: `feishu_doc`
 - upload images or files: `feishu_doc`
 - browser inspection and screenshots: `browser`
