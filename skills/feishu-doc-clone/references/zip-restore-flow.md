@@ -44,9 +44,11 @@ The script produces:
 
 ## Restoration rules
 
-- Prefer the largest Markdown file as the primary entry when the bundle contains multiple `.md` files and no clearer signal exists.
-- Preserve exported text faithfully, even if the source export contains encoding noise. Note that the noise came from the export, not the restore pipeline.
+- Do not rely only on file size; choose the primary Markdown file using structure-aware heuristics.
+- Repair encoding as far as practical with multi-encoding fallback and quality scoring.
+- Preserve exported text faithfully, but improve obvious wrapper noise such as exported span tags and HTML entities.
 - Use stable English filenames for uploaded images to avoid path encoding failures.
+- Keep an explicit image reference map so images can be inserted closer to their source positions during later refinement.
 - Always create a new Feishu document and return its link.
 
 ## User-visible output contract
@@ -60,5 +62,8 @@ At completion, always return the created Feishu document link and use that link 
 - image files are copied to ASCII-safe names
 - Feishu doc creation succeeds
 - markdown body writes successfully
+- at least the referenced images are uploadable
+- final reply contains the created Feishu doc link
+ccessfully
 - at least the referenced images are uploadable
 - final reply contains the created Feishu doc link

@@ -3,7 +3,7 @@ name: feishu-doc-clone
 description: Clone a restricted, read-only, or copy-protected Feishu doc/wiki page into a new editable Feishu document with strong structure fidelity. Use when a user provides a Feishu docx/wiki link and wants OCR extraction, screenshot-based recovery, markdown export, an editable duplicate, TOC/navigation restoration, image/table/formula preservation, or explicit authorization handling when Feishu permissions block direct reads.
 ---
 
-# Feishu Doc Cloner V2.0
+# Feishu Doc Cloner V2.1
 
 Rebuild a restricted Feishu document into a new editable Feishu document by orchestrating Feishu APIs, browser capture, OCR-style reconstruction, TOC restoration, and staged write-back.
 
